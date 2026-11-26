@@ -91,7 +91,7 @@
             this.eladogGames.Text = "eladogGames";
             this.eladogGames.LinkClicked += new System.Windows.Forms.LinkLabelLinkClickedEventHandler(this.eladogGames_LinkClicked);
             // 
-            // Form2
+            // about
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
@@ -101,7 +101,9 @@
             this.Controls.Add(this.pictureBox2);
             this.Controls.Add(this.label1);
             this.Controls.Add(this.pictureBox1);
-            this.Name = "Form2";
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.Fixed3D;
+            this.MaximizeBox = false;
+            this.Name = "about";
             this.Text = "About";
             this.Load += new System.EventHandler(this.Form2_Load);
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox3)).EndInit();

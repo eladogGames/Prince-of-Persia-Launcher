@@ -22,7 +22,7 @@ namespace Prince_of_Persia_Launcher
 
         private void eladogGames_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
         {
-
+            System.Diagnostics.Process.Start("https://github.com/eladogGames");
         }
 
         private void Form2_Load(object sender, EventArgs e)
