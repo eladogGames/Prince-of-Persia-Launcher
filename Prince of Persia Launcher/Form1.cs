@@ -13,10 +13,14 @@ namespace Prince_of_Persia_Launcher
 {
     public partial class Form1 : Form
     {
+        public string sdlpop;
+
         public Form1()
         {
             InitializeComponent();
         }
+
+
 
         private void Form1_Load(object sender, EventArgs e)
         {
@@ -38,6 +42,11 @@ namespace Prince_of_Persia_Launcher
         {
             var about = new about();
             about.ShowDialog();
+        }
+
+        private void button3_Click(object sender, EventArgs e)
+        {
+            Process.Start(Properties.Settings.Default.SDLPOP);
         }
     }
 }
