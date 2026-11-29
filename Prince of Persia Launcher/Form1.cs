@@ -48,5 +48,10 @@ namespace Prince_of_Persia_Launcher
         {
             Process.Start(Properties.Settings.Default.SDLPOP);
         }
+
+        private void label1_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
