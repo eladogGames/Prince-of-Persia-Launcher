@@ -37,6 +37,7 @@ namespace Prince_of_Persia_Launcher
             this.button2 = new System.Windows.Forms.Button();
             this.button3 = new System.Windows.Forms.Button();
             this.label1 = new System.Windows.Forms.Label();
+            this.button4 = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.SuspendLayout();
             // 
@@ -100,6 +101,16 @@ namespace Prince_of_Persia_Launcher
             this.label1.Text = "Prince of persia launcher\r\nDeveloper Version";
             this.label1.Click += new System.EventHandler(this.label1_Click);
             // 
+            // button4
+            // 
+            this.button4.Location = new System.Drawing.Point(240, 378);
+            this.button4.Name = "button4";
+            this.button4.Size = new System.Drawing.Size(310, 23);
+            this.button4.TabIndex = 5;
+            this.button4.Text = "Select Game";
+            this.button4.UseVisualStyleBackColor = true;
+            this.button4.Click += new System.EventHandler(this.button4_Click);
+            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -107,6 +118,7 @@ namespace Prince_of_Persia_Launcher
             this.BackColor = System.Drawing.SystemColors.Control;
             this.BackgroundImage = global::Prince_of_Persia_Launcher.Properties.Resources._1364;
             this.ClientSize = new System.Drawing.Size(800, 638);
+            this.Controls.Add(this.button4);
             this.Controls.Add(this.label1);
             this.Controls.Add(this.button3);
             this.Controls.Add(this.button2);
@@ -128,6 +140,7 @@ namespace Prince_of_Persia_Launcher
         private Button button2;
         private Button button3;
         private Label label1;
+        private Button button4;
     }
 }
 
