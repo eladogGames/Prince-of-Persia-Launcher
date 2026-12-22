@@ -11,11 +11,11 @@ using System.Runtime.InteropServices;
 
 namespace Prince_of_Persia_Launcher
 {
-    public partial class Form1 : Form
+    public partial class POP1 : Form
     {
         public string sdlpop;
 
-        public Form1()
+        public POP1()
         {
             InitializeComponent();
         }

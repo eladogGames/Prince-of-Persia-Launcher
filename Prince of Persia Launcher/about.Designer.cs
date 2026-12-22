@@ -29,10 +29,13 @@
         private void InitializeComponent()
         {
             this.label1 = new System.Windows.Forms.Label();
+            this.eladogGames = new System.Windows.Forms.LinkLabel();
+            this.pictureBox4 = new System.Windows.Forms.PictureBox();
             this.pictureBox3 = new System.Windows.Forms.PictureBox();
             this.pictureBox2 = new System.Windows.Forms.PictureBox();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
-            this.eladogGames = new System.Windows.Forms.LinkLabel();
+            this.linkLabel1 = new System.Windows.Forms.LinkLabel();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox4)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox3)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
@@ -49,11 +52,33 @@
             this.label1.TextAlign = System.Drawing.ContentAlignment.BottomLeft;
             this.label1.Click += new System.EventHandler(this.label1_Click);
             // 
+            // eladogGames
+            // 
+            this.eladogGames.AutoSize = true;
+            this.eladogGames.LinkBehavior = System.Windows.Forms.LinkBehavior.AlwaysUnderline;
+            this.eladogGames.Location = new System.Drawing.Point(33, 255);
+            this.eladogGames.Name = "eladogGames";
+            this.eladogGames.Size = new System.Drawing.Size(72, 13);
+            this.eladogGames.TabIndex = 4;
+            this.eladogGames.TabStop = true;
+            this.eladogGames.Text = "eladogGames";
+            this.eladogGames.LinkClicked += new System.Windows.Forms.LinkLabelLinkClickedEventHandler(this.eladogGames_LinkClicked);
+            // 
+            // pictureBox4
+            // 
+            this.pictureBox4.BackgroundImage = global::Prince_of_Persia_Launcher.Properties.Resources._51235978;
+            this.pictureBox4.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
+            this.pictureBox4.Location = new System.Drawing.Point(235, 143);
+            this.pictureBox4.Name = "pictureBox4";
+            this.pictureBox4.Size = new System.Drawing.Size(109, 109);
+            this.pictureBox4.TabIndex = 5;
+            this.pictureBox4.TabStop = false;
+            // 
             // pictureBox3
             // 
             this.pictureBox3.BackgroundImage = global::Prince_of_Persia_Launcher.Properties.Resources._127419792;
             this.pictureBox3.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.pictureBox3.Location = new System.Drawing.Point(115, 153);
+            this.pictureBox3.Location = new System.Drawing.Point(15, 143);
             this.pictureBox3.Name = "pictureBox3";
             this.pictureBox3.Size = new System.Drawing.Size(109, 109);
             this.pictureBox3.TabIndex = 3;
@@ -79,23 +104,25 @@
             this.pictureBox1.TabIndex = 0;
             this.pictureBox1.TabStop = false;
             // 
-            // eladogGames
+            // linkLabel1
             // 
-            this.eladogGames.AutoSize = true;
-            this.eladogGames.LinkBehavior = System.Windows.Forms.LinkBehavior.AlwaysUnderline;
-            this.eladogGames.Location = new System.Drawing.Point(137, 270);
-            this.eladogGames.Name = "eladogGames";
-            this.eladogGames.Size = new System.Drawing.Size(72, 13);
-            this.eladogGames.TabIndex = 4;
-            this.eladogGames.TabStop = true;
-            this.eladogGames.Text = "eladogGames";
-            this.eladogGames.LinkClicked += new System.Windows.Forms.LinkLabelLinkClickedEventHandler(this.eladogGames_LinkClicked);
+            this.linkLabel1.AutoSize = true;
+            this.linkLabel1.LinkBehavior = System.Windows.Forms.LinkBehavior.AlwaysUnderline;
+            this.linkLabel1.Location = new System.Drawing.Point(265, 255);
+            this.linkLabel1.Name = "linkLabel1";
+            this.linkLabel1.Size = new System.Drawing.Size(48, 13);
+            this.linkLabel1.TabIndex = 4;
+            this.linkLabel1.TabStop = true;
+            this.linkLabel1.Text = "shaharpr";
+            this.linkLabel1.LinkClicked += new System.Windows.Forms.LinkLabelLinkClickedEventHandler(this.eladogGames_LinkClicked);
             // 
             // about
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(800, 319);
+            this.Controls.Add(this.pictureBox4);
+            this.Controls.Add(this.linkLabel1);
             this.Controls.Add(this.eladogGames);
             this.Controls.Add(this.pictureBox3);
             this.Controls.Add(this.pictureBox2);
@@ -106,6 +133,7 @@
             this.Name = "about";
             this.Text = "About";
             this.Load += new System.EventHandler(this.Form2_Load);
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox4)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox3)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
@@ -121,5 +149,7 @@
         private System.Windows.Forms.PictureBox pictureBox2;
         private System.Windows.Forms.PictureBox pictureBox3;
         private System.Windows.Forms.LinkLabel eladogGames;
+        private System.Windows.Forms.PictureBox pictureBox4;
+        private System.Windows.Forms.LinkLabel linkLabel1;
     }
 }
