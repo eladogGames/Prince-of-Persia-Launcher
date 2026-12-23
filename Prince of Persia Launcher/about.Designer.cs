@@ -50,7 +50,7 @@
             this.label1.TabIndex = 1;
             this.label1.Text = "Version: Developer\r\n\r\nCredits:\r\n";
             this.label1.TextAlign = System.Drawing.ContentAlignment.BottomLeft;
-            this.label1.Click += new System.EventHandler(this.label1_Click);
+            this.label1.Click += new System.EventHandler(this.shaharpr_LinkClicked);
             // 
             // eladogGames
             // 
@@ -114,7 +114,7 @@
             this.linkLabel1.TabIndex = 4;
             this.linkLabel1.TabStop = true;
             this.linkLabel1.Text = "shaharpr";
-            this.linkLabel1.LinkClicked += new System.Windows.Forms.LinkLabelLinkClickedEventHandler(this.eladogGames_LinkClicked);
+            this.linkLabel1.LinkClicked += new System.Windows.Forms.LinkLabelLinkClickedEventHandler(this.shaharpr_LinkClicked);
             // 
             // about
             // 

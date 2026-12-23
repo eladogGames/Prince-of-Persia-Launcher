@@ -15,9 +15,9 @@ namespace Prince_of_Persia_Launcher
             InitializeComponent();
         }
 
-        private void label1_Click(object sender, EventArgs e)
+        private void shaharpr_LinkClicked(object sender, EventArgs e)
         {
-
+            System.Diagnostics.Process.Start("https://github.com/shaharpr");
         }
 
         private void eladogGames_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
