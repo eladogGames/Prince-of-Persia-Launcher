@@ -27,8 +27,9 @@ namespace Prince_of_Persia_Launcher
 
         private void button1_Click(object sender, EventArgs e)
         {
-            var about = new POP1();
-            about.Show();
+            Hide();
+            var POP1 = new POP1();
+            POP1.Show();
         }
 
         private void button1_MouseClick(object sender, MouseEventArgs e)
@@ -45,6 +46,11 @@ namespace Prince_of_Persia_Launcher
         {
             var about = new about();
             about.ShowDialog();
+
+        }
+
+        internal static void close()
+        {
         }
     }
 }
