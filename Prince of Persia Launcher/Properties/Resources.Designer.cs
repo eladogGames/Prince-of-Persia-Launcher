@@ -73,6 +73,16 @@ namespace Prince_of_Persia_Launcher.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap _105354 {
+            get {
+                object obj = ResourceManager.GetObject("105354", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap _127419792 {
             get {
                 object obj = ResourceManager.GetObject("127419792", resourceCulture);

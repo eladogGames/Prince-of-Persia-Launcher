@@ -42,7 +42,9 @@ namespace Prince_of_Persia_Launcher
 
         private void button3_Click(object sender, EventArgs e)
         {
-
+            Hide();
+            var POPSOT = new POPSOT();
+            POPSOT.Show();
         }
 
         private void button4_Click(object sender, EventArgs e)

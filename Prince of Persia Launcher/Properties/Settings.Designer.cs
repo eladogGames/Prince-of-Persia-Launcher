@@ -46,5 +46,17 @@ namespace Prince_of_Persia_Launcher.Properties {
                 this["POP2"] = value;
             }
         }
+        
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("")]
+        public string POPSOT {
+            get {
+                return ((string)(this["POPSOT"]));
+            }
+            set {
+                this["POPSOT"] = value;
+            }
+        }
     }
 }

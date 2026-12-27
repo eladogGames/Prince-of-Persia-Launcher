@@ -43,6 +43,12 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="POPSOT.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="POPSOT.Designer.cs">
+      <DependentUpon>POPSOT.cs</DependentUpon>
+    </Compile>
     <Compile Include="POP1.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -77,6 +83,9 @@
       <DependentUpon>Settings.cs</DependentUpon>
     </Compile>
     <Compile Include="Settings1.cs" />
+    <EmbeddedResource Include="POPSOT.resx">
+      <DependentUpon>POPSOT.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="POP1.resx">
       <DependentUpon>POP1.cs</DependentUpon>
     </EmbeddedResource>
@@ -139,6 +148,9 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="Resources\POP2VER.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\105354.jpg" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
