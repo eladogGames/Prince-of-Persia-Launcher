@@ -67,7 +67,7 @@ namespace Prince_of_Persia_Launcher
             // 
             this.button3.Anchor = System.Windows.Forms.AnchorStyles.Top;
             this.button3.Font = new System.Drawing.Font("Microsoft Sans Serif", 48F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(177)));
-            this.button3.Location = new System.Drawing.Point(240, 268);
+            this.button3.Location = new System.Drawing.Point(245, 268);
             this.button3.Name = "button3";
             this.button3.Size = new System.Drawing.Size(310, 103);
             this.button3.TabIndex = 3;
@@ -90,7 +90,7 @@ namespace Prince_of_Persia_Launcher
             // 
             // button4
             // 
-            this.button4.Location = new System.Drawing.Point(240, 378);
+            this.button4.Location = new System.Drawing.Point(245, 378);
             this.button4.Name = "button4";
             this.button4.Size = new System.Drawing.Size(310, 23);
             this.button4.TabIndex = 5;

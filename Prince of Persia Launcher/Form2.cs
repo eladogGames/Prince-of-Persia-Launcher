@@ -1,4 +1,5 @@
-﻿using System;
+﻿using Prince_of_Persia_Launcher.Resources;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -22,7 +23,9 @@ namespace Prince_of_Persia_Launcher
 
         private void button2_Click(object sender, EventArgs e)
         {
-
+            Hide();
+            var POP2 = new POP2();
+            POP2.Show();
         }
 
         private void button1_Click(object sender, EventArgs e)

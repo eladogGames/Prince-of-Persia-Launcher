@@ -56,9 +56,8 @@ namespace Prince_of_Persia_Launcher
 
         private void button4_Click(object sender, EventArgs e)
         {
-            Hide();
-            var about = new Form2();
-            about.Show();
+            Application.Restart();
+
         }
 
         private void POP1_FormClosing(object sender, FormClosingEventArgs e)

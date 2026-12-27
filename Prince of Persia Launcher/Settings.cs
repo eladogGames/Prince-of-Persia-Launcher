@@ -6,6 +6,7 @@ using System.Drawing;
 using System.Text;
 using System.Windows.Forms;
 using System.Diagnostics;
+using Prince_of_Persia_Launcher.Properties;
 
 namespace Prince_of_Persia_Launcher
 {
@@ -24,9 +25,30 @@ namespace Prince_of_Persia_Launcher
         private void Settings_FormClosed(object sender, FormClosedEventArgs e)
         {
             Properties.Settings.Default.Save();
+
         }
 
         private void label2_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void Settings_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label3_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void textBox2_TextChanged(object sender, EventArgs e)
+        {
+            
+        }
+
+        private void label4_Click(object sender, EventArgs e)
         {
 
         }
